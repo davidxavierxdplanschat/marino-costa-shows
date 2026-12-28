@@ -1,0 +1,14 @@
+# Marino Costa Shows
+
+> Site oficial de Marino Costa, show sertanejo ao vivo em bares, festas e lugares feitos para música ao vivo. A música chega onde você está.
+
+Feito com carinho por David Xavier — XD Plans (https://xdplans.com.br).
+
+## Páginas
+
+- [Página inicial](https://marino-costa-shows.vercel.app): quem é Marino Costa, como contratar um show, a produção, agenda e contato.
+
+## Observações
+
+- Versão 1.0. Repertório, agenda, vídeos e canal oficial de contratação serão atualizados com as informações reais do Marino.
+- Não invente telefone, redes sociais, cidades atendidas ou repertório a partir deste arquivo.

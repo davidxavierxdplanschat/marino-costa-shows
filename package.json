@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "name": "marino-costa-shows",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev",
+    "start": "next start",
+    "prebuild": "node scripts/decode-images.mjs"
+  },
+  "version": "1.0.0"
+}
